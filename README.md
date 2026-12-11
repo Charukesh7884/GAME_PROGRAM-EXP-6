@@ -43,11 +43,17 @@
   • Place the AI enemy in the map and assign its controller and behavior tree.
   • Press Play: the AI should roam when the player is far and chase the player when within sight.
 ## Output:
-<img width="1200" height="871" alt="image" src="https://github.com/user-attachments/assets/c24453b6-378f-47cc-8e44-77c4326f66b1" />
+**1. AI Character Blueprint**
 
-<img width="1016" height="428" alt="image" src="https://github.com/user-attachments/assets/07904130-f883-4dfa-945e-ca123c5b70c2" />
+![AI Character](https://github.com/user-attachments/assets/31f11a56-41ad-41a2-9377-5fdc96f0aa17)
 
-<img width="1297" height="498" alt="image" src="https://github.com/user-attachments/assets/74b08a81-a9e0-4a60-ba90-fb62d0c8b5a4" />
+**2. AI Character – Event Graph**
 
-## Result:
-   The AI character roams randomly within a defined area. When the player enters its sight range, the AI stops roaming and begins to chase the player until the player is out of sight, after which it resumes roaming.
+![AI Character Event Graph](https://github.com/user-attachments/assets/60a9aef7-e288-4b02-9561-a792a3e3038c)
+
+**3. Behaviour Tree**
+
+![Behaviour Tree](https://github.com/user-attachments/assets/ddd0f9ca-889d-4bb7-bb9d-7badd46ba700)
+
+## Result
+Successfully created an AI character in Unreal Engine and implemented AI behaviour using Blueprint Visual Scripting, AI Controllers, and Behaviour Trees to control autonomous character movement.
